@@ -2,7 +2,7 @@
 
 ## Student
 
-Name: Arun Goud
+Name: J. Bhuvana sri 
 
 ## Technologies Used
 
